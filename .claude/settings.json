@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(r'd:\\\\my_bots\\\\mail_bot.py'\\).read\\(\\)\\); print\\('OK: syntax valid'\\)\")"
+    ]
+  }
+}
